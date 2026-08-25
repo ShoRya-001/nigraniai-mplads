@@ -1,0 +1,76 @@
+work_id,title,district,state,category,sanction_amount,expenditure,progress,status
+MPL-VAD-2026-0142,Community Road Ward 12,Vadodara,Gujarat,Rural Roads,2000000,1840000,35,In progress
+MPL-VAD-2026-0097,Community Road Ward 12 Extension,Vadodara,Gujarat,Rural Roads,1900000,520000,28,In progress
+MPL-PAT-2026-0821,Drinking Water Pipeline,Patna,Bihar,Water Supply,3150000,2460000,56,In progress
+MPL-JAI-2026-0004,Solar Lighting Community Asset 4,Jaipur,Rajasthan,Solar Lighting,3900000,3715256,97,Completed
+MPL-VAD-2026-0005,Rural Roads Community Asset 5,Vadodara,Gujarat,Rural Roads,800000,186603,32,In progress
+MPL-PAT-2026-0006,Water Supply Community Asset 6,Patna,Bihar,Water Supply,1400000,955377,79,In progress
+MPL-GUW-2026-0007,Buildings Community Asset 7,Guwahati,Assam,Buildings,3900000,2161173,62,In progress
+MPL-BEL-2026-0008,Sanitation Community Asset 8,Belagavi,Karnataka,Sanitation,2400000,1813875,66,In progress
+MPL-JAI-2026-0009,Solar Lighting Community Asset 9,Jaipur,Rajasthan,Solar Lighting,3000000,2399783,70,In progress
+MPL-VAD-2026-0010,Rural Roads Community Asset 10,Vadodara,Gujarat,Rural Roads,4000000,1407414,31,In progress
+MPL-PAT-2026-0011,Water Supply Community Asset 11,Patna,Bihar,Water Supply,1300000,1212891,93,Completed
+MPL-GUW-2026-0012,Buildings Community Asset 12,Guwahati,Assam,Buildings,2600000,1870925,80,In progress
+MPL-BEL-2026-0013,Sanitation Community Asset 13,Belagavi,Karnataka,Sanitation,2700000,858699,25,In progress
+MPL-JAI-2026-0014,Solar Lighting Community Asset 14,Jaipur,Rajasthan,Solar Lighting,3100000,2067158,68,In progress
+MPL-VAD-2026-0015,Rural Roads Community Asset 15,Vadodara,Gujarat,Rural Roads,1300000,1049234,73,In progress
+MPL-PAT-2026-0016,Water Supply Community Asset 16,Patna,Bihar,Water Supply,3900000,1323438,36,In progress
+MPL-GUW-2026-0017,Buildings Community Asset 17,Guwahati,Assam,Buildings,3900000,3129822,72,In progress
+MPL-BEL-2026-0018,Sanitation Community Asset 18,Belagavi,Karnataka,Sanitation,2400000,1820256,75,In progress
+MPL-JAI-2026-0019,Solar Lighting Community Asset 19,Jaipur,Rajasthan,Solar Lighting,3800000,3301353,87,In progress
+MPL-VAD-2026-0020,Rural Roads Community Asset 20,Vadodara,Gujarat,Rural Roads,900000,798435,95,Completed
+MPL-PAT-2026-0021,Water Supply Community Asset 21,Patna,Bihar,Water Supply,1600000,595475,28,In progress
+MPL-GUW-2026-0022,Buildings Community Asset 22,Guwahati,Assam,Buildings,4100000,1601601,35,In progress
+MPL-BEL-2026-0023,Sanitation Community Asset 23,Belagavi,Karnataka,Sanitation,3500000,2589673,82,In progress
+MPL-JAI-2026-0024,Solar Lighting Community Asset 24,Jaipur,Rajasthan,Solar Lighting,2200000,861521,37,In progress
+MPL-VAD-2026-0025,Rural Roads Community Asset 25,Vadodara,Gujarat,Rural Roads,3700000,3182184,82,In progress
+MPL-PAT-2026-0026,Water Supply Community Asset 26,Patna,Bihar,Water Supply,2400000,2170648,93,Completed
+MPL-GUW-2026-0027,Buildings Community Asset 27,Guwahati,Assam,Buildings,2700000,2640487,92,In progress
+MPL-BEL-2026-0028,Sanitation Community Asset 28,Belagavi,Karnataka,Sanitation,4000000,3556111,83,In progress
+MPL-JAI-2026-0029,Solar Lighting Community Asset 29,Jaipur,Rajasthan,Solar Lighting,3300000,2318354,77,In progress
+MPL-VAD-2026-0030,Rural Roads Community Asset 30,Vadodara,Gujarat,Rural Roads,2500000,317382,23,In progress
+MPL-PAT-2026-0031,Water Supply Community Asset 31,Patna,Bihar,Water Supply,3700000,3569246,88,In progress
+MPL-GUW-2026-0032,Buildings Community Asset 32,Guwahati,Assam,Buildings,3100000,1285331,47,In progress
+MPL-BEL-2026-0033,Sanitation Community Asset 33,Belagavi,Karnataka,Sanitation,3900000,3148727,81,In progress
+MPL-JAI-2026-0034,Solar Lighting Community Asset 34,Jaipur,Rajasthan,Solar Lighting,3900000,3030869,77,In progress
+MPL-VAD-2026-0035,Rural Roads Community Asset 35,Vadodara,Gujarat,Rural Roads,1000000,546497,59,In progress
+MPL-PAT-2026-0036,Water Supply Community Asset 36,Patna,Bihar,Water Supply,1400000,1140663,78,In progress
+MPL-GUW-2026-0037,Buildings Community Asset 37,Guwahati,Assam,Buildings,4000000,2140453,55,In progress
+MPL-BEL-2026-0038,Sanitation Community Asset 38,Belagavi,Karnataka,Sanitation,1900000,1571133,76,In progress
+MPL-JAI-2026-0039,Solar Lighting Community Asset 39,Jaipur,Rajasthan,Solar Lighting,3800000,1239541,30,In progress
+MPL-VAD-2026-0040,Rural Roads Community Asset 40,Vadodara,Gujarat,Rural Roads,3900000,2341166,69,In progress
+MPL-PAT-2026-0041,Water Supply Community Asset 41,Patna,Bihar,Water Supply,3400000,1306867,40,In progress
+MPL-GUW-2026-0042,Buildings Community Asset 42,Guwahati,Assam,Buildings,800000,176035,33,In progress
+MPL-BEL-2026-0043,Sanitation Community Asset 43,Belagavi,Karnataka,Sanitation,1300000,535659,47,In progress
+MPL-JAI-2026-0044,Solar Lighting Community Asset 44,Jaipur,Rajasthan,Solar Lighting,1000000,1000837,91,In progress
+MPL-VAD-2026-0045,Rural Roads Community Asset 45,Vadodara,Gujarat,Rural Roads,3000000,903232,41,In progress
+MPL-PAT-2026-0046,Water Supply Community Asset 46,Patna,Bihar,Water Supply,3900000,1539013,39,In progress
+MPL-GUW-2026-0047,Buildings Community Asset 47,Guwahati,Assam,Buildings,3800000,3372710,97,Completed
+MPL-BEL-2026-0048,Sanitation Community Asset 48,Belagavi,Karnataka,Sanitation,4000000,1990923,59,In progress
+MPL-JAI-2026-0049,Solar Lighting Community Asset 49,Jaipur,Rajasthan,Solar Lighting,1800000,800139,39,In progress
+MPL-VAD-2026-0050,Rural Roads Community Asset 50,Vadodara,Gujarat,Rural Roads,2700000,2258626,86,In progress
+MPL-PAT-2026-0051,Water Supply Community Asset 51,Patna,Bihar,Water Supply,1700000,1597066,88,In progress
+MPL-GUW-2026-0052,Buildings Community Asset 52,Guwahati,Assam,Buildings,3200000,1028330,23,In progress
+MPL-BEL-2026-0053,Sanitation Community Asset 53,Belagavi,Karnataka,Sanitation,3200000,674524,31,In progress
+MPL-JAI-2026-0054,Solar Lighting Community Asset 54,Jaipur,Rajasthan,Solar Lighting,3000000,2268762,67,In progress
+MPL-VAD-2026-0055,Rural Roads Community Asset 55,Vadodara,Gujarat,Rural Roads,900000,222463,25,In progress
+MPL-PAT-2026-0056,Water Supply Community Asset 56,Patna,Bihar,Water Supply,2800000,1636682,60,In progress
+MPL-GUW-2026-0057,Buildings Community Asset 57,Guwahati,Assam,Buildings,1500000,1408866,85,In progress
+MPL-BEL-2026-0058,Sanitation Community Asset 58,Belagavi,Karnataka,Sanitation,1800000,763496,41,In progress
+MPL-JAI-2026-0059,Solar Lighting Community Asset 59,Jaipur,Rajasthan,Solar Lighting,2100000,1660894,77,In progress
+MPL-VAD-2026-0060,Rural Roads Community Asset 60,Vadodara,Gujarat,Rural Roads,3700000,3400294,98,Completed
+MPL-PAT-2026-0061,Water Supply Community Asset 61,Patna,Bihar,Water Supply,1200000,1072587,92,In progress
+MPL-GUW-2026-0062,Buildings Community Asset 62,Guwahati,Assam,Buildings,2000000,678999,44,In progress
+MPL-BEL-2026-0063,Sanitation Community Asset 63,Belagavi,Karnataka,Sanitation,1100000,948530,79,In progress
+MPL-JAI-2026-0064,Solar Lighting Community Asset 64,Jaipur,Rajasthan,Solar Lighting,2000000,1738597,83,In progress
+MPL-VAD-2026-0065,Rural Roads Community Asset 65,Vadodara,Gujarat,Rural Roads,900000,365028,38,In progress
+MPL-PAT-2026-0066,Water Supply Community Asset 66,Patna,Bihar,Water Supply,2100000,2011525,88,In progress
+MPL-GUW-2026-0067,Buildings Community Asset 67,Guwahati,Assam,Buildings,1600000,718170,42,In progress
+MPL-BEL-2026-0068,Sanitation Community Asset 68,Belagavi,Karnataka,Sanitation,1900000,1248849,71,In progress
+MPL-JAI-2026-0069,Solar Lighting Community Asset 69,Jaipur,Rajasthan,Solar Lighting,3400000,987594,32,In progress
+MPL-VAD-2026-0070,Rural Roads Community Asset 70,Vadodara,Gujarat,Rural Roads,1900000,1114703,66,In progress
+MPL-PAT-2026-0071,Water Supply Community Asset 71,Patna,Bihar,Water Supply,3700000,3514412,85,In progress
+MPL-GUW-2026-0072,Buildings Community Asset 72,Guwahati,Assam,Buildings,3400000,1931938,58,In progress
+MPL-BEL-2026-0073,Sanitation Community Asset 73,Belagavi,Karnataka,Sanitation,2800000,2439447,88,In progress
+MPL-JAI-2026-0074,Solar Lighting Community Asset 74,Jaipur,Rajasthan,Solar Lighting,1500000,1420929,89,In progress
+MPL-VAD-2026-0075,Rural Roads Community Asset 75,Vadodara,Gujarat,Rural Roads,2500000,1020131,34,In progress
