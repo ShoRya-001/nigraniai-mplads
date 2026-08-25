@@ -6,3 +6,4 @@
 .geoCallout{position:absolute;right:9px;top:9px;background:#fff;border:1px solid #d5e0e5;border-radius:3px;padding:7px;box-shadow:0 2px 7px #17324814;font-size:9px;color:#637582}.geoCallout b{display:block;color:#a55115;margin-bottom:2px}
 .toast{position:fixed;right:24px;bottom:24px;z-index:30;background:#073d50;color:#fff;padding:12px 16px;border-radius:4px;box-shadow:0 8px 24px #00152644;font-size:12px;font-weight:600;max-width:390px}
 .search{outline:none}.search:focus{border-color:#1d5f93;box-shadow:0 0 0 2px #dbe8fb}
+.globalSearch input{border:0;outline:0;background:transparent;width:220px;font:inherit;color:#1b3650}.globalSearch input::placeholder{color:#738596}.more{color:#8ca0ae;font-size:16px;letter-spacing:1px;padding:0 4px}@media(max-width:650px){.globalSearch input{display:none}}
