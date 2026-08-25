@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: nigraniai
+      POSTGRES_USER: nigraniai
+      POSTGRES_PASSWORD: change-me-before-deployment
+    volumes: [postgres_data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nigraniai -d nigraniai"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  api:
+    build: ./apps/api
+    environment:
+      DATABASE_URL: postgresql+psycopg://nigraniai:change-me-before-deployment@postgres:5432/nigraniai
+      CORS_ORIGINS: http://localhost:5173
+      APP_ENV: development
+    ports: ["8002:8000"]
+    depends_on:
+      postgres: {condition: service_healthy}
+volumes:
+  postgres_data:

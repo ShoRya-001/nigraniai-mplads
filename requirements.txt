@@ -1,0 +1,4 @@
+numpy>=1.24
+scikit-learn>=1.3
+# Prototype intentionally uses Python standard-library HTTP + SQLite.
+# Production: FastAPI, SQLAlchemy, PostgreSQL/PostGIS, Redis, MLflow.
