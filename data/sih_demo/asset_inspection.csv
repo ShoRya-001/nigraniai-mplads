@@ -1,0 +1,4 @@
+work_id,latitude,longitude,evidence_ref,inspection_status
+MPL-VAD-2026-0142,22.3071,73.1812,GEO-VAD-142,Pending
+MPL-VAD-2026-0097,22.308,73.182,GEO-VAD-097,Pending
+MPL-PAT-2026-0821,25.61,85.14,GEO-PAT-821,Verified
