@@ -249,6 +249,18 @@ def action(alert_id:str,payload:ActionIn,p:Principal=Depends(require('MOSPI_ADMI
   if not a:raise HTTPException(404,'Alert not found')
   s.add(AuditEvent(entity_type='alert',entity_id=alert_id,action=payload.action,actor=p.user_id,detail=payload.note)); a.status='Under review';s.commit();return {'alert_id':alert_id,'status':a.status,'message':'Action stored in immutable audit-event table.'}
 
+@app.post('/api/v1/reset-demo',status_code=status.HTTP_200_OK)
+def reset_demo(p:Principal=Depends(require('MOSPI_ADMIN','DATA_STEWARD'))):
+ from sqlalchemy import delete
+ with Session() as s:
+  for model in (AuditEvent,ImportError,StagedRecord,ImportBatch,AssetEvidence,ProgressUpdate,Payment,PortfolioSnapshot,Alert,Work):
+   s.execute(delete(model))
+  s.commit()
+  seed();seed_demo_evidence()
+ s.add(AuditEvent(entity_type='system',entity_id='demo',action='RESET_DEMO',actor=p.user_id,detail='All demo data cleared and reseeded'))
+ s.commit()
+ return {'status':'reset','message':'Demo data reset to the seeded baseline. Re-upload the five standard files for a clean flow.'}
+
 
 # --- Serve built React app from the same service (one domain; relative /api works) ---
 import os as _os
