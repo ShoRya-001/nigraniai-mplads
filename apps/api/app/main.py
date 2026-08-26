@@ -9,6 +9,8 @@ from difflib import SequenceMatcher
 from openpyxl import load_workbook
 from fastapi import FastAPI, HTTPException, UploadFile, File, Form, status, Depends
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, ConfigDict, Field
 from sqlalchemy import Date, DateTime, Float, ForeignKey, Integer, String, Text, JSON, create_engine, select
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship, sessionmaker
@@ -246,3 +248,21 @@ def action(alert_id:str,payload:ActionIn,p:Principal=Depends(require('MOSPI_ADMI
   a=s.get(Alert,alert_id)
   if not a:raise HTTPException(404,'Alert not found')
   s.add(AuditEvent(entity_type='alert',entity_id=alert_id,action=payload.action,actor=p.user_id,detail=payload.note)); a.status='Under review';s.commit();return {'alert_id':alert_id,'status':a.status,'message':'Action stored in immutable audit-event table.'}
+
+
+# --- Serve built React app from the same service (one domain; relative /api works) ---
+import os as _os
+WEB_DIST = _os.getenv('WEB_DIST', '/app/../web/dist')
+@app.get('/')
+def index():
+    f = _os.path.join(WEB_DIST, 'index.html')
+    if _os.path.exists(f): return FileResponse(f)
+    return {'message':'NigraniAI API. Build the web app and set WEB_DIST to serve the dashboard here.'}
+if _os.path.isdir(WEB_DIST):
+    @app.get('/{path:path}')
+    def spa(path:str):
+        candidate=_os.path.join(WEB_DIST, path)
+        if path and _os.path.isfile(candidate): return FileResponse(candidate)
+        f=_os.path.join(WEB_DIST,'index.html')
+        if _os.path.isfile(f): return FileResponse(f)
+        return {'message':'Not found'}
