@@ -91,7 +91,7 @@ def geo_distance_km(a,b):
 @asynccontextmanager
 async def lifespan(app:FastAPI): Base.metadata.create_all(engine);seed();seed_demo_evidence();yield
 app=FastAPI(title='NigraniAI MPLADS API',version='1.0.0',description='Explainable risk intelligence API. Scores require authorised human review.',lifespan=lifespan)
-app.add_middleware(CORSMiddleware,allow_origins=os.getenv('CORS_ORIGINS','http://localhost:5173').split(','),allow_methods=['*'],allow_headers=['*'])
+app.add_middleware(CORSMiddleware,allow_origins=os.getenv('CORS_ORIGINS','http://localhost:5173').split(','),allow_methods=['GET','POST'],allow_headers=['Authorization','Content-Type','X-Demo-Role','X-Demo-User','X-Demo-State','X-Demo-District'])
 @app.get('/health')
 def health():return {'status':'healthy','service':'nigraniai-api','version':'1.0.0','environment':os.getenv('APP_ENV','development')}
 @app.get('/api/v1/auth/me')
